@@ -96,6 +96,9 @@
         }
 
         .grid-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
             background: white;
             padding: 26px;
             border-radius: 9px;
@@ -120,6 +123,25 @@
         .grid-card p {
             line-height: 1.6;
             color: #555;
+        }
+
+        .read-more {
+            margin-top: auto;
+            padding: 9px 18px;
+            border: 1px solid #A50F32;
+            border-radius: 5px;
+            background: transparent;
+            color: #A50F32;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .read-more:hover {
+            background: #A50F32;
+            color: white;
         }
 
         .grid-card.featured {
@@ -167,7 +189,14 @@
             transform: scale(1.05);
         }
 
-        /* MOBILE: stack the navbar and the grid, desktop untouched */
+        /* TABLET: two cards per row */
+        @media (max-width: 1024px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* MOBILE: one card per row, navbar stacked */
         @media (max-width: 768px) {
             .navbar {
                 flex-wrap: wrap;
@@ -276,6 +305,7 @@
                  alt="Iron Man armour on display at San Diego Comic-Con, with other Iron Man suits lit up behind it">
             <h2>Iron Man</h2>
             <p>The engineer: powered armour, an arc reactor and a workshop full of prototypes.</p>
+            <button type="button" class="read-more">Read More</button>
         </section>
 
         <section class="grid-card">
@@ -283,6 +313,7 @@
                  alt="Spider-Man cosplayer in a red and blue suit, with the sea and a church tower behind him">
             <h2>Spider-Man</h2>
             <p>The student: classes, clubs and a city to look after.</p>
+            <button type="button" class="read-more">Read More</button>
         </section>
 
         <section class="grid-card">
@@ -290,6 +321,7 @@
                  alt="Batman cosplayer in a grey suit and black cape, standing against a plain grey backdrop">
             <h2>Batman</h2>
             <p>The planner: no powers, no shortcuts, just preparation and discipline.</p>
+            <button type="button" class="read-more">Read More</button>
         </section>
     </main>
 
