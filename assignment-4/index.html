@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox and Grid Assignment</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            color: #222;
+        }
+
+        /* PAGE 1: FLEXBOX NAVIGATION */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #172554;
+            padding: 14px 7%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo-mark {
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            background: #f59e0b;
+            color: #172554;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: #fbbf24;
+        }
+
+        .login-btn {
+            border: none;
+            border-radius: 5px;
+            background: #f59e0b;
+            color: #172554;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            background: #fbbf24;
+        }
+
+        /* PAGE 2: CSS GRID SECTION */
+        .grid-header {
+            background: #172554;
+            color: white;
+            padding: 24px 7%;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .grid-header h1 {
+            margin-bottom: 8px;
+        }
+
+        .grid-container {
+            width: 86%;
+            max-width: 1100px;
+            margin: 35px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .grid-card {
+            background: white;
+            padding: 26px;
+            border-radius: 9px;
+            border: 1px solid #e2e8f0;
+            min-height: 150px;
+        }
+
+        .grid-card h2 {
+            color: #172554;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .grid-card p {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .grid-card.featured {
+            grid-column: span 2;
+            background: #eaf0ff;
+        }
+
+        .grid-footer {
+            text-align: center;
+            color: #666;
+            padding: 18px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- FLEXBOX NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-mark">C</div>
+            <span>COLLEGE</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="login-btn">Login</button>
+    </nav>
+
+    <!-- CSS GRID CONTENT -->
+    <header class="grid-header" id="home">
+        <h1>Welcome to Our College</h1>
+        <p>Learn, explore and build your future.</p>
+    </header>
+
+    <main class="grid-container">
+        <section class="grid-card featured" id="about">
+            <h2>About Our College</h2>
+            <p>Our college provides an environment where students can learn new skills,
+            work together and prepare for future opportunities.</p>
+        </section>
+
+        <section class="grid-card" id="courses">
+            <h2>Courses</h2>
+            <p>Explore different subjects and develop your knowledge.</p>
+        </section>
+
+        <section class="grid-card">
+            <h2>Campus Life</h2>
+            <p>Take part in activities, events and student communities.</p>
+        </section>
+
+        <section class="grid-card" id="contact">
+            <h2>Contact</h2>
+            <p>Contact the college office for more information and assistance.</p>
+        </section>
+    </main>
+
+    <footer class="grid-footer">
+        <p>College Website | CSS Flexbox and Grid Assignment</p>
+    </footer>
+
+</body>
+</html>
