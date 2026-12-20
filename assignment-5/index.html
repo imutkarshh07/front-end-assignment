@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quad AI | CSS Responsive Design Assignment</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f4f5;
+            color: #222;
+        }
+
+        /* PAGE 1: FLEXBOX NAVIGATION */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #A50F32;
+            padding: 14px 7%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo-img {
+            height: 34px;
+            width: auto;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: #ffd8de;
+        }
+
+        .login-btn {
+            border: none;
+            border-radius: 5px;
+            background: #ffffff;
+            color: #A50F32;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            background: #ffd8de;
+        }
+
+        /* PAGE 2: CSS GRID SECTION */
+        .grid-header {
+            background: #A50F32;
+            color: white;
+            padding: 24px 7%;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .grid-header h1 {
+            margin-bottom: 8px;
+        }
+
+        .grid-container {
+            width: 86%;
+            max-width: 1100px;
+            margin: 35px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .grid-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            background: white;
+            padding: 26px;
+            border-radius: 9px;
+            border: 1px solid #ecdde0;
+            min-height: 150px;
+            overflow: hidden;
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+
+        .grid-card:hover {
+            transform: translateY(-4px);
+            border-color: #A50F32;
+            box-shadow: 0 12px 26px rgba(165, 15, 50, 0.16);
+        }
+
+        .grid-card h2 {
+            color: #A50F32;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .grid-card p {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .read-more {
+            margin-top: auto;
+            padding: 9px 18px;
+            border: 1px solid #A50F32;
+            border-radius: 5px;
+            background: transparent;
+            color: #A50F32;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .read-more:hover {
+            background: #A50F32;
+            color: white;
+        }
+
+        .grid-card.featured {
+            grid-column: span 2;
+            background: #fdeef1;
+        }
+
+        .heroes-link {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .heroes-link a {
+            display: inline-block;
+            background: #A50F32;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 26px;
+            border-radius: 5px;
+            transition: background 0.2s ease;
+        }
+
+        .heroes-link a:hover {
+            background: #c2143c;
+        }
+
+        .grid-footer {
+            text-align: center;
+            color: #666;
+            padding: 18px;
+            margin-top: 25px;
+        }
+    
+        .card-img {
+            display: block;
+            width: calc(100% + 52px);
+            height: 200px;
+            margin: -26px -26px 18px -26px;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+
+        .grid-card:hover .card-img {
+            transform: scale(1.05);
+        }
+
+        /* TABLET: two cards per row */
+        @media (max-width: 1024px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* MOBILE: one card per row, navbar stacked */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+                gap: 10px 16px;
+                padding: 12px 5%;
+            }
+
+            .logo {
+                order: 1;
+            }
+
+            .login-btn {
+                order: 2;
+                padding: 8px 16px;
+                font-size: 14px;
+            }
+
+            .nav-links {
+                order: 3;
+                flex-basis: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 16px;
+            }
+
+            .nav-links a {
+                font-size: 14px;
+            }
+
+            .grid-header {
+                margin-top: 20px;
+                padding: 20px 5%;
+            }
+
+            .grid-header h1 {
+                font-size: 24px;
+            }
+
+            .grid-container {
+                width: 90%;
+                grid-template-columns: 1fr;
+                gap: 16px;
+                margin: 24px auto;
+            }
+
+            .grid-card {
+                padding: 20px;
+                min-height: 0;
+            }
+
+            .grid-card h2 {
+                font-size: 18px;
+            }
+
+            .grid-card.featured {
+                grid-column: span 1;
+            }
+
+            .heroes-link {
+                margin-top: 22px;
+            }
+
+            .grid-footer {
+                padding: 14px;
+                margin-top: 18px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .card-img {
+                width: calc(100% + 40px);
+                margin: -20px -20px 16px -20px;
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- FLEXBOX NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/quad-ai-logo-white.svg" alt="Quad AI" class="logo-img">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="../assignment-4/index.html#about">About</a></li>
+            <li><a href="../assignment-4/index.html#courses">Courses</a></li>
+            <li><a href="../assignment-4/index.html#contact">Contact</a></li>
+            <li><a href="../assignment-4/heroes.html">Heroes</a></li>
+        </ul>
+
+        <button class="login-btn">Login</button>
+    </nav>
+
+    <!-- CSS GRID CONTENT -->
+    <header class="grid-header" id="home">
+        <h1>Meet the Heroes</h1>
+        <p>Three suits, three stories, one campus.</p>
+    </header>
+
+    <main class="grid-container">
+        <section class="grid-card">
+            <img class="card-img" src="assets/iron-man.jpg"
+                 alt="Iron Man armour on display at San Diego Comic-Con, with other Iron Man suits lit up behind it">
+            <h2>Iron Man</h2>
+            <p>The engineer: powered armour, an arc reactor and a workshop full of prototypes.</p>
+            <button type="button" class="read-more">Read More</button>
+        </section>
+
+        <section class="grid-card">
+            <img class="card-img" src="assets/spider-man.jpg"
+                 alt="Spider-Man cosplayer in a red and blue suit, with the sea and a church tower behind him">
+            <h2>Spider-Man</h2>
+            <p>The student: classes, clubs and a city to look after.</p>
+            <button type="button" class="read-more">Read More</button>
+        </section>
+
+        <section class="grid-card">
+            <img class="card-img" src="assets/batman.jpg"
+                 alt="Batman cosplayer in a grey suit and black cape, standing against a plain grey backdrop">
+            <h2>Batman</h2>
+            <p>The planner: no powers, no shortcuts, just preparation and discipline.</p>
+            <button type="button" class="read-more">Read More</button>
+        </section>
+    </main>
+
+    <footer class="grid-footer">
+        <p>Quad AI | CSS Responsive Design Assignment</p>
+    </footer>
+
+</body>
+</html>
