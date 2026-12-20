@@ -145,6 +145,75 @@
             padding: 18px;
             margin-top: 25px;
         }
+
+        /* MOBILE: stack the navbar and the grid, desktop untouched */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+                gap: 10px 16px;
+                padding: 12px 5%;
+            }
+
+            .logo {
+                order: 1;
+            }
+
+            .login-btn {
+                order: 2;
+                padding: 8px 16px;
+                font-size: 14px;
+            }
+
+            .nav-links {
+                order: 3;
+                flex-basis: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 16px;
+            }
+
+            .nav-links a {
+                font-size: 14px;
+            }
+
+            .grid-header {
+                margin-top: 20px;
+                padding: 20px 5%;
+            }
+
+            .grid-header h1 {
+                font-size: 24px;
+            }
+
+            .grid-container {
+                width: 90%;
+                grid-template-columns: 1fr;
+                gap: 16px;
+                margin: 24px auto;
+            }
+
+            .grid-card {
+                padding: 20px;
+                min-height: 0;
+            }
+
+            .grid-card h2 {
+                font-size: 18px;
+            }
+
+            .grid-card.featured {
+                grid-column: span 1;
+            }
+
+            .heroes-link {
+                margin-top: 22px;
+            }
+
+            .grid-footer {
+                padding: 14px;
+                margin-top: 18px;
+            }
+        }
     </style>
 </head>
 <body>
