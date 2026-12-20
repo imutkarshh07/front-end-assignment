@@ -101,15 +101,6 @@
             border-radius: 9px;
             border: 1px solid #e2e8f0;
             min-height: 150px;
-            overflow: hidden;
-        }
-
-        .card-img {
-            display: block;
-            width: calc(100% + 52px);
-            height: 170px;
-            margin: -26px -26px 18px -26px;
-            object-fit: cover;
         }
 
         .grid-card h2 {
@@ -126,9 +117,26 @@
         .grid-card.featured {
             grid-column: span 2;
             background: #eaf0ff;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
+        }
+
+        .heroes-link {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .heroes-link a {
+            display: inline-block;
+            background: #172554;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 26px;
+            border-radius: 5px;
+            transition: background 0.2s ease;
+        }
+
+        .heroes-link a:hover {
+            background: #1e3a8a;
         }
 
         .grid-footer {
@@ -136,12 +144,6 @@
             color: #666;
             padding: 18px;
             margin-top: 25px;
-        }
-
-        .photo-credit {
-            font-size: 12px;
-            color: #8a8f98;
-            margin-top: 6px;
         }
     </style>
 </head>
@@ -158,6 +160,7 @@
             <li><a href="#about">About</a></li>
             <li><a href="#courses">Courses</a></li>
             <li><a href="#contact">Contact</a></li>
+            <li><a href="heroes.html">Heroes</a></li>
         </ul>
 
         <button class="login-btn">Login</button>
@@ -177,30 +180,27 @@
         </section>
 
         <section class="grid-card" id="courses">
-            <img class="card-img" src="assets/iron-man.jpg"
-                 alt="Iron Man armour on display at San Diego Comic-Con, with other Iron Man suits lit up behind it">
-            <h2>Iron Man</h2>
-            <p>Genius, billionaire, engineer. Explore the subjects that build real things: AI, machine learning and full-stack projects.</p>
+            <h2>Courses</h2>
+            <p>Explore different subjects and develop your knowledge.</p>
         </section>
 
         <section class="grid-card">
-            <img class="card-img" src="assets/spider-man.jpg"
-                 alt="Spider-Man cosplayer in a red and blue suit, with the sea and a church tower behind him">
-            <h2>Spider-Man</h2>
-            <p>Clubs, events and late-night builds. Swing into the student communities that keep campus moving.</p>
+            <h2>Campus Life</h2>
+            <p>Take part in activities, events and student communities.</p>
         </section>
 
         <section class="grid-card" id="contact">
-            <img class="card-img" src="assets/batman.jpg"
-                 alt="Batman cosplayer in a grey suit and black cape, standing against a plain grey backdrop">
-            <h2>Batman</h2>
-            <p>Reach the campus office for information and assistance, day or night.</p>
+            <h2>Contact</h2>
+            <p>Contact the Quad AI office for more information and assistance.</p>
         </section>
     </main>
 
+    <p class="heroes-link">
+        <a href="heroes.html">Meet the heroes</a>
+    </p>
+
     <footer class="grid-footer">
         <p>Quad AI | CSS Flexbox and Grid Assignment</p>
-        <p class="photo-credit">Photos via Wikimedia Commons: Pat Loika (CC BY 2.0), Prefeitura de Olinda (CC BY 2.0), William Tung (CC BY-SA 2.0).</p>
     </footer>
 
 </body>

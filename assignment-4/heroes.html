@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quad AI | Heroes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            color: #222;
+        }
+
+        /* PAGE 1: FLEXBOX NAVIGATION */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #172554;
+            padding: 14px 7%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo-img {
+            height: 34px;
+            width: auto;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.2s ease;
+        }
+
+        .nav-links a:hover {
+            color: #fbbf24;
+        }
+
+        .login-btn {
+            border: none;
+            border-radius: 5px;
+            background: #f59e0b;
+            color: #172554;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            background: #fbbf24;
+        }
+
+        /* PAGE 2: CSS GRID SECTION */
+        .grid-header {
+            background: #172554;
+            color: white;
+            padding: 24px 7%;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .grid-header h1 {
+            margin-bottom: 8px;
+        }
+
+        .grid-container {
+            width: 86%;
+            max-width: 1100px;
+            margin: 35px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .grid-card {
+            background: white;
+            padding: 26px;
+            border-radius: 9px;
+            border: 1px solid #e2e8f0;
+            min-height: 150px;
+            overflow: hidden;
+        }
+
+        .grid-card h2 {
+            color: #172554;
+            margin-bottom: 12px;
+            font-size: 20px;
+        }
+
+        .grid-card p {
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .grid-card.featured {
+            grid-column: span 2;
+            background: #eaf0ff;
+        }
+
+        .heroes-link {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .heroes-link a {
+            display: inline-block;
+            background: #172554;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 26px;
+            border-radius: 5px;
+            transition: background 0.2s ease;
+        }
+
+        .heroes-link a:hover {
+            background: #1e3a8a;
+        }
+
+        .grid-footer {
+            text-align: center;
+            color: #666;
+            padding: 18px;
+            margin-top: 25px;
+        }
+    
+        .card-img {
+            display: block;
+            width: calc(100% + 52px);
+            height: 200px;
+            margin: -26px -26px 18px -26px;
+            object-fit: cover;
+        }
+
+        .photo-credit {
+            font-size: 12px;
+            color: #8a8f98;
+            margin-top: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- FLEXBOX NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="assets/quad-ai-logo-white.svg" alt="Quad AI" class="logo-img">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#courses">Courses</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="heroes.html">Heroes</a></li>
+        </ul>
+
+        <button class="login-btn">Login</button>
+    </nav>
+
+    <!-- CSS GRID CONTENT -->
+    <header class="grid-header" id="heroes">
+        <h1>Meet the Heroes</h1>
+        <p>Three suits, three stories, one campus.</p>
+    </header>
+
+    <main class="grid-container">
+        <section class="grid-card">
+            <img class="card-img" src="assets/iron-man.jpg"
+                 alt="Iron Man armour on display at San Diego Comic-Con, with other Iron Man suits lit up behind it">
+            <h2>Iron Man</h2>
+            <p>The engineer: powered armour, an arc reactor and a workshop full of prototypes.</p>
+        </section>
+
+        <section class="grid-card">
+            <img class="card-img" src="assets/spider-man.jpg"
+                 alt="Spider-Man cosplayer in a red and blue suit, with the sea and a church tower behind him">
+            <h2>Spider-Man</h2>
+            <p>The student: classes, clubs and a city to look after.</p>
+        </section>
+
+        <section class="grid-card">
+            <img class="card-img" src="assets/batman.jpg"
+                 alt="Batman cosplayer in a grey suit and black cape, standing against a plain grey backdrop">
+            <h2>Batman</h2>
+            <p>The planner: no powers, no shortcuts, just preparation and discipline.</p>
+        </section>
+    </main>
+
+    <p class="heroes-link">
+        <a href="index.html">Back to the assignment page</a>
+    </p>
+
+    <footer class="grid-footer">
+        <p>Quad AI | CSS Flexbox and Grid Assignment</p>
+        <p class="photo-credit">Photos via Wikimedia Commons: Pat Loika (CC BY 2.0), Prefeitura de Olinda (CC BY 2.0), William Tung (CC BY-SA 2.0).</p>
+    </footer>
+
+</body>
+</html>
